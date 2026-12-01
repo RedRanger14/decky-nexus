@@ -17,7 +17,7 @@ Browse, download, install, and enable/disable [Nexus Mods](https://www.nexusmods
 
 ## Supported games
 
-Thirty games. Every one unmarked below was installed, modded and played
+Thirty-one games. Every one unmarked below was installed, modded and played
 on real hardware before it shipped. That is what supported means here: not
 that the code has a config entry for it, but that someone finished a
 session with mods running.
@@ -30,28 +30,29 @@ session with mods running.
 6. Fallout: New Vegas
 7. Graveyard Keeper \*
 8. Helldivers 2
-9. Just Cause 4 \*
-10. Kingdom Come: Deliverance
-11. Kingdom Come: Deliverance II
-12. Marvel's Midnight Suns \*
-13. Mass Effect Legendary Edition
-14. Middle-earth: Shadow of Mordor \*
-15. Mount & Blade II: Bannerlord
-16. NieR:Automata
-17. No Man's Sky \*
-18. Palworld
-19. Red Dead Redemption 2
-20. Resident Evil 4
-21. Skyrim Special Edition
-22. Slay the Spire 2
-23. STAR WARS Battlefront II (2017)
-24. Stardew Valley
-25. Starfield \*
-26. Subnautica
-27. Subnautica 2
-28. Subnautica: Below Zero
-29. The Witcher 3
-30. Valheim
+9. I Am Future \*
+10. Just Cause 4 \*
+11. Kingdom Come: Deliverance
+12. Kingdom Come: Deliverance II
+13. Marvel's Midnight Suns \*
+14. Mass Effect Legendary Edition
+15. Middle-earth: Shadow of Mordor \*
+16. Mount & Blade II: Bannerlord
+17. NieR:Automata
+18. No Man's Sky \*
+19. Palworld
+20. Red Dead Redemption 2
+21. Resident Evil 4
+22. Skyrim Special Edition
+23. Slay the Spire 2
+24. STAR WARS Battlefront II (2017)
+25. Stardew Valley
+26. Starfield \*
+27. Subnautica
+28. Subnautica 2
+29. Subnautica: Below Zero
+30. The Witcher 3
+31. Valheim
 
 \* Community added game. Not tested by author.
 

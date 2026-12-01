@@ -2142,6 +2142,29 @@ export const SUPPORTED_GAMES: Record<number, SupportedGame> = {
       ],
     },
   },
+  1658040: {
+    appId: 1658040,
+    displayName: "I Am Future",
+    nexusDomain: "iamfuture",
+    installDirName: "I Am Future",
+    modsSubdir: "BepInEx/plugins",
+    moddedSaveWarning: false,
+    processName: "I Am Future.exe",
+    framework: {
+      name: "BepInEx",
+      detectFile: "winhttp.dll",
+      url: "www.nexusmods.com/iamfuture/mods/1",
+      nexusModId: 1,
+      installKind: "copyRoot",
+      launchOptionsTemplate: 'WINEDLLOVERRIDES="winhttp=n,b" %command%',
+      cleanupPrefixes: [
+        "BepInEx",
+        "winhttp.dll",
+        "doorstop_config.ini",
+        ".doorstop_version",
+      ],
+    },
+  },
 };
 
 /** Positional params several backend calls need for install-mode dispatch. */

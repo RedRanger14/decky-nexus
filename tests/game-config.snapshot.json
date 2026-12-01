@@ -669,6 +669,30 @@
     ]
   },
   {
+    "appId": "1658040",
+    "displayName": "I Am Future",
+    "nexusDomain": "iamfuture",
+    "installDirName": "I Am Future",
+    "modsSubdir": "BepInEx/plugins",
+    "pluginsTxtSubpath": null,
+    "pluginsTxtStyle": null,
+    "installMode": null,
+    "frameworkName": "BepInEx",
+    "launchOptionsTemplate": "WINEDLLOVERRIDES=\"winhttp=n,b\" %command%",
+    "prefixTools": [
+      "1"
+    ],
+    "manualTools": 0,
+    "hasLauncherBypass": false,
+    "hasSetupInis": false,
+    "hasLogAdapter": false,
+    "hasOwnLauncher": false,
+    "longWaitAtMods": null,
+    "cleanupPrefixes": [
+      "\"BepInEx\", \"winhttp.dll\", \"doorstop_config.ini\", \".doorstop_version\","
+    ]
+  },
+  {
     "appId": "1716740",
     "displayName": "Starfield",
     "nexusDomain": "starfield",
